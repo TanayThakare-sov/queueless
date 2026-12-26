@@ -1,0 +1,11 @@
+{
+  "name": "queueless",
+  "private": true,
+  "type": "module",
+  "scripts": { "dev": "vite", "server": "node --env-file=.env server.js", "build": "vite build" },
+  "dependencies": {
+    "react": "18.3.1", "react-dom": "18.3.1", "express": "^4.21.2", "mongoose": "^8.9.0",
+    "bcryptjs": "^2.4.3", "jsonwebtoken": "^9.0.2", "socket.io": "^4.8.1", "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": { "vite": "^5.4.19", "@vitejs/plugin-react": "^4.3.4" }
+}
