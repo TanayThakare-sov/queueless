@@ -1,0 +1,1 @@
+// Lets the browser show notifications, including on Android

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { api, useQueue } from './store.js'
 import Charts from './Charts.jsx'
 import { VisitSummary, History, ReportTools } from './Extras.jsx'
+import Notifier from './Notifier.jsx'
 
 export default function App() {
   const [user, setUser] = useState(() => JSON.parse(sessionStorage.getItem('user') || 'null'))
@@ -52,6 +53,7 @@ function Home({ user, logout }) {
         </section>
         <section className="panel">
           {error && <p role="alert">{error}</p>}
+          <Notifier user={user} data={data} />
           {user.role === 'patient' ? <Patient data={data} send={send} user={user} /> : <Reception data={data} send={send} />}
         </section>
       </main>
